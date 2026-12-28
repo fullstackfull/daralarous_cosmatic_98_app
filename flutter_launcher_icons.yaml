@@ -1,0 +1,6 @@
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/icon_luncher_logo.jpg"
+  remove_alpha_ios: true
+
