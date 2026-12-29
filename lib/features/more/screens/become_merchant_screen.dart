@@ -25,7 +25,7 @@ class BecomeMerchantScreen extends StatefulWidget {
 
 class _BecomeMerchantScreenState extends State<BecomeMerchantScreen> {
   static const String _registration =
-      '${AppConstants.baseUrl}/vendor/auth/registration';
+      '${AppConstants.baseUrl}/vendor/auth/registration/index';
   static const String _scheme = 'daralarousseller';
   static const String _app = '$_scheme://';
   static const String _appOnAndroid =
