@@ -700,27 +700,38 @@ void main() {
       ..physicalSize = const Size(390, 700)
       ..devicePixelRatio = 1;
     addTearDown(tester.view.reset);
-    await tester.pumpWidget(RepaintBoundary(
-      child: wearing(
-        lookOf(const {}, Brightness.dark),
-        const AuraPage(title: 'Categories', hasBack: false, slivers: [
-          AuraPinned(child: SizedBox.expand()),
-          SliverToBoxAdapter(
-              child: ColoredBox(
-                  color: Color(0xFFFF0000),
-                  child: SizedBox(height: 2000, width: double.infinity))),
-        ]),
-      ),
-    ));
-    await tester.drag(find.byType(CustomScrollView), const Offset(0, -500));
-    await tester.pumpAndSettle();
+    Future<Uint8List> over(Color beneath) async {
+      await tester.pumpWidget(RepaintBoundary(
+        child: wearing(
+          lookOf(const {}, Brightness.dark),
+          AuraPage(title: 'Categories', hasBack: false, slivers: [
+            const AuraPinned(child: SizedBox.expand()),
+            SliverToBoxAdapter(
+                child: ColoredBox(
+                    color: beneath,
+                    child:
+                        const SizedBox(height: 2000, width: double.infinity))),
+          ]),
+        ),
+      ));
+      await tester.drag(find.byType(CustomScrollView), const Offset(0, -500));
+      await tester.pumpAndSettle();
 
-    final red = await _pixels(tester);
-    int redAt(double y) => red.getUint8((y.toInt() * 390 + 8) * 4);
-    for (var y = 0.0; y < 119; y++) {
-      expect(redAt(y), lessThan(80), reason: 'at $y');
+      return (await _pixels(tester)).buffer.asUint8List();
     }
-    expect(redAt(200), 255);
+
+    // The header wears the shop's own colour, so what counts is that it looks the same whatever has gone beneath it.
+    final red = await over(const Color(0xFFFF0000));
+    final black = await over(const Color(0xFF000000));
+    const line = 390 * 4;
+    for (var y = 0; y < 119; y++) {
+      expect(red.sublist(y * line, (y + 1) * line),
+          black.sublist(y * line, (y + 1) * line),
+          reason: 'at $y');
+    }
+    int redAt(Uint8List pixels, int y) => pixels[y * line + 8 * 4];
+    expect(redAt(red, 200), 255);
+    expect(redAt(black, 200), 0);
   });
 
   testWidgets('the ground lies under a page and takes no touch from it',
