@@ -108,141 +108,141 @@
         "light": {
             "primary": {
                 "type": "color",
-                "default": "#053522"
+                "default": "#D40E73"
             },
             "on_primary": {
                 "type": "color",
-                "default": "#F7F4EA"
+                "default": "#FFFFFF"
             },
             "accent": {
                 "type": "color",
-                "default": "#C9A77E"
+                "default": "#F6C667"
             },
             "on_accent": {
                 "type": "color",
-                "default": "#0B2E22"
+                "default": "#4A0E2C"
             },
             "background": {
                 "type": "color",
-                "default": "#F7F4EA"
+                "default": "#FDF5F8"
             },
             "surface": {
                 "type": "color",
-                "default": "#FFFDF7"
+                "default": "#FFFFFF"
             },
             "surface_alt": {
                 "type": "color",
-                "default": "#ECE8DA"
+                "default": "#F8E3ED"
             },
             "text": {
                 "type": "color",
-                "default": "#0B2E22"
+                "default": "#4A0E2C"
             },
             "muted_text": {
                 "type": "color",
-                "default": "#4D6358"
+                "default": "#7C4A62"
             },
             "border": {
                 "type": "color",
-                "default": "#DDD7C5"
+                "default": "#EFCFDD"
             },
             "highlight": {
                 "type": "color",
-                "default": "#D9A3AD"
+                "default": "#F3A6C8"
             },
             "success": {
                 "type": "color",
-                "default": "#1E5B4C"
+                "default": "#2A6B45"
             },
             "warning": {
                 "type": "color",
-                "default": "#8A5200"
+                "default": "#80500A"
             },
             "error": {
                 "type": "color",
-                "default": "#A8283A"
+                "default": "#A83A12"
             },
             "glass_tint": {
                 "type": "color",
-                "default": "#FFFDF7"
+                "default": "#FFFFFF"
             }
         },
         "dark": {
             "primary": {
                 "type": "color",
-                "default": "#F7F4EA"
+                "default": "#F3A6C8"
             },
             "on_primary": {
                 "type": "color",
-                "default": "#053522"
+                "default": "#4A0E2C"
             },
             "accent": {
                 "type": "color",
-                "default": "#C9A77E"
+                "default": "#F6C667"
             },
             "on_accent": {
                 "type": "color",
-                "default": "#0B2E22"
+                "default": "#4A0E2C"
             },
             "background": {
                 "type": "color",
-                "default": "#04231A"
+                "default": "#1F0512"
             },
             "surface": {
                 "type": "color",
-                "default": "#0A3325"
+                "default": "#330A1F"
             },
             "surface_alt": {
                 "type": "color",
-                "default": "#114032"
+                "default": "#4A0E2C"
             },
             "text": {
                 "type": "color",
-                "default": "#F7F4EA"
+                "default": "#FDF3F8"
             },
             "muted_text": {
                 "type": "color",
-                "default": "#B9C7BC"
+                "default": "#DDB3C6"
             },
             "border": {
                 "type": "color",
-                "default": "#235141"
+                "default": "#6E2849"
             },
             "highlight": {
                 "type": "color",
-                "default": "#D9A3AD"
+                "default": "#F07DB2"
             },
             "success": {
                 "type": "color",
-                "default": "#8FD0B4"
+                "default": "#9BD3B0"
             },
             "warning": {
                 "type": "color",
-                "default": "#F0C070"
+                "default": "#F0BE62"
             },
             "error": {
                 "type": "color",
-                "default": "#FFB3BC"
+                "default": "#FFB59A"
             },
             "glass_tint": {
                 "type": "color",
-                "default": "#0B2E22"
+                "default": "#330A1F"
             }
         },
         "typography": {
             "family_ar": {
                 "type": "select",
-                "default": "tajawal",
+                "default": "el_messiri",
                 "options": [
-                    "tajawal",
+                    "el_messiri",
                     "system"
                 ]
             },
             "family_en": {
                 "type": "select",
-                "default": "montserrat",
+                "default": "manrope",
                 "options": [
-                    "montserrat",
+                    "manrope",
                     "system"
                 ]
             },
@@ -4960,13 +4960,13 @@
                     "type": "number",
                     "default": 0,
                     "min": 0,
-                    "max": 1000000
+                    "max": 1000000000
                 },
                 "max": {
                     "type": "number",
                     "default": 0,
                     "min": 0,
-                    "max": 1000000
+                    "max": 1000000000
                 },
                 "image": {
                     "type": "image",
@@ -5438,42 +5438,42 @@
             "allow_toggle": true
         },
         "light": {
-            "primary": "#053522",
-            "on_primary": "#F7F4EA",
-            "accent": "#C9A77E",
-            "on_accent": "#0B2E22",
-            "background": "#F7F4EA",
-            "surface": "#FFFDF7",
-            "surface_alt": "#ECE8DA",
-            "text": "#0B2E22",
-            "muted_text": "#4D6358",
-            "border": "#DDD7C5",
-            "highlight": "#D9A3AD",
-            "success": "#1E5B4C",
-            "warning": "#8A5200",
-            "error": "#A8283A",
-            "glass_tint": "#FFFDF7"
+            "primary": "#D40E73",
+            "on_primary": "#FFFFFF",
+            "accent": "#F6C667",
+            "on_accent": "#4A0E2C",
+            "background": "#FDF5F8",
+            "surface": "#FFFFFF",
+            "surface_alt": "#F8E3ED",
+            "text": "#4A0E2C",
+            "muted_text": "#7C4A62",
+            "border": "#EFCFDD",
+            "highlight": "#F3A6C8",
+            "success": "#2A6B45",
+            "warning": "#80500A",
+            "error": "#A83A12",
+            "glass_tint": "#FFFFFF"
         },
         "dark": {
-            "primary": "#F7F4EA",
-            "on_primary": "#053522",
-            "accent": "#C9A77E",
-            "on_accent": "#0B2E22",
-            "background": "#04231A",
-            "surface": "#0A3325",
-            "surface_alt": "#114032",
-            "text": "#F7F4EA",
-            "muted_text": "#B9C7BC",
-            "border": "#235141",
-            "highlight": "#D9A3AD",
-            "success": "#8FD0B4",
-            "warning": "#F0C070",
-            "error": "#FFB3BC",
-            "glass_tint": "#0B2E22"
+            "primary": "#F3A6C8",
+            "on_primary": "#4A0E2C",
+            "accent": "#F6C667",
+            "on_accent": "#4A0E2C",
+            "background": "#1F0512",
+            "surface": "#330A1F",
+            "surface_alt": "#4A0E2C",
+            "text": "#FDF3F8",
+            "muted_text": "#DDB3C6",
+            "border": "#6E2849",
+            "highlight": "#F07DB2",
+            "success": "#9BD3B0",
+            "warning": "#F0BE62",
+            "error": "#FFB59A",
+            "glass_tint": "#330A1F"
         },
         "typography": {
-            "family_ar": "tajawal",
-            "family_en": "montserrat",
+            "family_ar": "el_messiri",
+            "family_en": "manrope",
             "scale": 100,
             "heading_weight": "700",
             "body_weight": "400",
