@@ -125,7 +125,7 @@ void main() {
       await draw(
           tester,
           holding([
-            area({'background': '#D40E73', 'padding': 40}),
+            area({'background': '#C60C6B', 'padding': 40}),
             ('text', const {'title': '', 'content': null}),
             ('button', const {'title': 'Leads nowhere'}),
             area(),
@@ -279,7 +279,7 @@ void main() {
         for (final shape in const ['solid', 'outline']) {
           for (final (colour, ground) in const [
             ('#F3D9DC', Color(0xFFF3D9DC)),
-            ('#D40E73', Color(0xFFD40E73)),
+            ('#C60C6B', Color(0xFFC60C6B)),
           ]) {
             await draw(
                 tester,
@@ -361,7 +361,7 @@ void main() {
     final things = <Thing>[
       for (var at = 0; at < 4; at++) ...[
         area(
-            {'padding': 64, 'share': 3, if (at.isOdd) 'background': '#D40E73'}),
+            {'padding': 64, 'share': 3, if (at.isOdd) 'background': '#C60C6B'}),
         words('$long $at', 'What is written under it goes on and on.'),
         picture('A caption that goes on $at'),
         line('$long, line $at', 'With more words under it'),

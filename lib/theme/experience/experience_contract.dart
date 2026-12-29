@@ -174,7 +174,7 @@ abstract final class ExperienceContract {
       'allow_toggle': FlagField(true),
     },
     'light': {
-      'primary': ColorField('#D40E73'),
+      'primary': ColorField('#C60C6B'),
       'on_primary': ColorField('#FFFFFF'),
       'accent': ColorField('#F6C667'),
       'on_accent': ColorField('#4A0E2C'),

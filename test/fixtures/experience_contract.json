@@ -108,7 +108,7 @@
         "light": {
             "primary": {
                 "type": "color",
-                "default": "#D40E73"
+                "default": "#C60C6B"
             },
             "on_primary": {
                 "type": "color",
@@ -5438,7 +5438,7 @@
             "allow_toggle": true
         },
         "light": {
-            "primary": "#D40E73",
+            "primary": "#C60C6B",
             "on_primary": "#FFFFFF",
             "accent": "#F6C667",
             "on_accent": "#4A0E2C",

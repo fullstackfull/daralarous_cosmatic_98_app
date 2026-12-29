@@ -158,7 +158,7 @@ void main() {
         'something_new': {'field': 1},
       }));
 
-      expect(read.light.word('primary'), '#D40E73');
+      expect(read.light.word('primary'), '#C60C6B');
       expect(read.light.word('accent'), '#ABCDEF');
       expect(read.light.word('text'), '#4A0E2C');
       expect(read.glass.blur, 14);
@@ -209,7 +209,7 @@ void main() {
   group('the tokens of a page carry the look', () {
     test('through the copy kept on the phone', () {
       final tokens = ThemeTokens.fromJson(<String, dynamic>{
-        'colors': {'primary': '#D40E73'},
+        'colors': {'primary': '#C60C6B'},
         'experience': document['example'],
       });
       final kept = ThemeTokens.fromJson(
@@ -222,7 +222,7 @@ void main() {
         () {
       expect(
           ThemeTokens.fromJson(<String, dynamic>{
-            'colors': {'primary': '#D40E73'},
+            'colors': {'primary': '#C60C6B'},
           }).experience,
           Experience.signature);
       expect(ThemePayload.none.tokens.experience, Experience.signature);
