@@ -35,11 +35,11 @@ class _ServerThatListsThePoundFirst implements SplashServiceInterface {
             },
             <String, dynamic>{
               'id': 9,
-              'name': 'Iraqi Dinar',
-              'symbol': 'IQD',
-              'code': 'IQD',
+              'name': 'Kuwaiti Dinar',
+              'symbol': 'KWD',
+              'code': 'KWD',
               'status': 1,
-              'exchange_rate': 1310,
+              'exchange_rate': 0.307,
             },
           ],
         },
@@ -70,7 +70,7 @@ class _ServerThatListsThePoundFirst implements SplashServiceInterface {
 }
 
 /// The app was first written for a shop of Syria and took the pound wherever a server listed it before the shop's own money, so a shop of
-/// Iraq could show its dinars as pounds.
+/// Kuwait could show its dinars as pounds.
 void main() {
   late AppDatabase database;
   late SharedPreferences preferences;
@@ -110,13 +110,13 @@ void main() {
   }
 
   testWidgets(
-      'a shop of Iraq shows its dinars though the pound is listed first',
+      'a shop of Kuwait shows its dinars though the pound is listed first',
       (WidgetTester tester) async {
     final server =
-        await openIn(tester, const HomeCountry(code: 'IQ', currency: 'IQD'));
+        await openIn(tester, const HomeCountry(code: 'KW', currency: 'KWD'));
 
-    expect(controller.myCurrency?.code, 'IQD');
-    expect(server.kept, 'IQD');
+    expect(controller.myCurrency?.code, 'KWD');
+    expect(server.kept, 'KWD');
   });
 
   testWidgets('a shop of Syria goes on showing the pound',
