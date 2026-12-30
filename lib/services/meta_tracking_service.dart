@@ -103,18 +103,8 @@ class MetaTrackingService {
     debugPrint('🔄 MetaTrackingService config updated');
     debugPrint('   Tracking Enabled: $isTrackingEnabled');
 
-    // طباعة قيم Facebook App ID من الـ Backend
-    if (_configModel?.metaAppTracking != null) {
-      if (Platform.isAndroid && _configModel!.metaAppTracking!.android != null) {
-        debugPrint('📱 Android Meta App ID from Backend: ${_configModel!.metaAppTracking!.android!.metaAppId}');
-        debugPrint('📱 Android Package Name: ${_configModel!.metaAppTracking!.android!.packageName}');
-        debugPrint('📱 Android Client Token from Backend: ${_configModel!.metaAppTracking!.android!.clientToken}');
-      } else if (Platform.isIOS && _configModel!.metaAppTracking!.ios != null) {
-        debugPrint('📱 iOS Meta App ID from Backend: ${_configModel!.metaAppTracking!.ios!.metaAppId}');
-        debugPrint('📱 iOS Bundle ID: ${_configModel!.metaAppTracking!.ios!.bundleId}');
-        debugPrint('📱 iOS Client Token from Backend: ${_configModel!.metaAppTracking!.ios!.clientToken}');
-      }
-    }
+    // The resolved Meta identifiers are not logged: the client token is a credential, and the rest
+    // only ever accompanied it. Whether tracking is on is logged above, which is the useful part.
   }
 
   /// إرسال حدث إلى الـ Backend API
@@ -388,7 +378,7 @@ class MetaTrackingService {
         },
       );
 
-      debugPrint('📊 Meta Event: Purchase ($amount $currency)');
+      if (kDebugMode) debugPrint('📊 Meta Event: Purchase recorded');
     } catch (e) {
       debugPrint('⚠️ Meta purchase error: $e');
     }
